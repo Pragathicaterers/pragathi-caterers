@@ -2,403 +2,322 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="PRAGATHI CATERERS">
-<meta name="theme-color" content="#176b49">
-
 <title>PRAGATHI CATERERS</title>
-
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f3f7f4;
-  color: #24342b;
-  margin: 0;
-}
-
-header {
-  background: #176b49;
-  color: white;
-  text-align: center;
-  padding: 20px 12px;
-}
-
-header h1 {
-  margin: 0 0 8px;
-  font-size: 25px;
-}
-
-.container {
-  max-width: 800px;
-  margin: auto;
-  padding: 15px;
-}
-
-.card {
-  background: white;
-  padding: 18px;
-  margin-bottom: 15px;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px #ddd;
-}
-
-h2, h3 {
-  color: #176b49;
-}
-
-label {
-  display: block;
-  font-weight: bold;
-  margin-top: 12px;
-}
-
-input, textarea {
-  width: 100%;
-  padding: 11px;
-  margin: 7px 0;
-  border: 1px solid #ccc;
-  border-radius: 7px;
-  font-size: 16px;
-}
-
-textarea {
-  min-height: 65px;
-}
-
-button {
-  background: #176b49;
-  color: white;
-  padding: 12px 15px;
-  border: none;
-  border-radius: 8px;
-  margin: 5px 4px 5px 0;
-  font-size: 15px;
-  cursor: pointer;
-}
-
-button.secondary {
-  background: #e4eee7;
-  color: #176b49;
-}
-
-button.danger {
-  background: #a62d2d;
-}
-
-.summary {
-  background: #e9f5ed;
-  border-radius: 9px;
-  padding: 14px;
-  margin-top: 15px;
-}
-
-.summary strong {
-  font-size: 21px;
-}
-
-.meal {
-  border: 1px solid #d7e5da;
-  border-radius: 10px;
-  padding: 12px;
-  margin: 12px 0;
-}
-
-#invoice {
-  display: block;
-  background: white;
-  padding: 20px;
-  margin: 15px;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px #ddd;
-  overflow-x: auto;
-}
-
-#invoice:empty {
-  display: none;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 13px;
-}
-
-th, td {
-  border: 1px solid #ddd;
-  padding: 8px;
-  text-align: left;
-  vertical-align: top;
-}
-
-th {
-  background: #e9f5ed;
-}
-
-.saved-item {
-  border-bottom: 1px solid #ddd;
-  padding: 12px 0;
-}
-
-.warning {
-  color: #a62d2d;
-  font-weight: bold;
-}
-
-.muted {
-  color: #65756a;
-  font-size: 13px;
-}
-
-.actions {
-  margin-top: 12px;
-}
-
-@media print {
-  header,
-  .container,
-  .no-print,
-  .actions {
-    display: none !important;
-  }
-
-  body {
-    background: white;
-  }
-
-  #invoice {
-    display: block !important;
-    box-shadow: none;
-    margin: 0;
-    padding: 10px;
-    overflow: visible;
-  }
-
-  #invoice table {
-    font-size: 12px;
-  }
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#f3f7f4;color:#24342b}
+header{background:#176b49;color:white;text-align:center;padding:20px}
+header h1{margin:0 0 8px;font-size:25px}
+main{max-width:750px;margin:auto;padding:15px}
+.card{background:white;padding:18px;margin-bottom:15px;border-radius:12px}
+h2,h3{color:#176b49}
+label{display:block;margin-top:12px;font-weight:bold}
+input,textarea{width:100%;padding:11px;margin:7px 0;border:1px solid #ccc;border-radius:7px;font-size:16px}
+textarea{min-height:60px}
+button{background:#176b49;color:white;border:0;border-radius:8px;padding:12px;margin:5px 3px 5px 0;font-size:15px}
+.summary{background:#e8f5ec;padding:15px;border-radius:9px;margin-top:15px}
+.meal{border:1px solid #ddd;padding:12px;border-radius:10px;margin:12px 0}
+.saved{border-bottom:1px solid #ddd;padding:12px 0}
+#invoice{display:none;background:white;padding:20px;margin:15px;border-radius:12px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border:1px solid #ddd;padding:8px;text-align:left}
+th{background:#e8f5ec}
+@media print{
+header,main,.no-print{display:none!important}
+#invoice{display:block!important;margin:0;padding:10px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <h1>🍽️ PRAGATHI CATERERS</h1>
-  <p>📞 +91 9845163099</p>
-  <p>Smart Catering Management</p>
+<h1>🍽️ PRAGATHI CATERERS</h1>
+<p>📞 9845163099</p>
 </header>
 
-<div class="container">
+<main>
 
-  <div class="card">
-    <h2>Customer Details / ಗ್ರಾಹಕರ ವಿವರ</h2>
+<section class="card">
+<h2>Customer Details / ಗ್ರಾಹಕರ ವಿವರ</h2>
 
-    <label>Customer Name / ಗ್ರಾಹಕರ ಹೆಸರು</label>
-    <input id="customer" placeholder="Enter customer name">
+<label>Customer Name</label>
+<input id="customer">
 
-    <label>WhatsApp Number / ವಾಟ್ಸಾಪ್ ಸಂಖ್ಯೆ</label>
-    <input id="phone" type="tel" inputmode="tel"
-      placeholder="10-digit mobile number">
+<label>WhatsApp Number</label>
+<input id="phone" type="tel">
 
-    <label>Event Name / ಕಾರ್ಯಕ್ರಮ</label>
-    <input id="eventName"
-      placeholder="Wedding, Birthday, Engagement">
+<label>Event Date</label>
+<input id="eventDate" type="date">
 
-    <label>Event Location / ಸ್ಥಳ</label>
-    <input id="location"
-      placeholder="Enter event location">
+<label>Bill Date</label>
+<input id="billDate" type="date">
 
-    <label>Event Date / ಕಾರ್ಯಕ್ರಮದ ದಿನಾಂಕ</label>
-    <input id="eventDate" type="date">
+<label>Payment Due Date</label>
+<input id="dueDate" type="date">
+</section>
 
-    <label>Bill Date / ಬಿಲ್ ದಿನಾಂಕ</label>
-    <input id="billDate" type="date">
+<section class="card">
+<h2>🍽️ Meal Details</h2>
 
-    <label>Payment Due Date / ಪಾವತಿ ಕೊನೆಯ ದಿನ</label>
-    <input id="dueDate" type="date">
-  </div>
-
-  <div class="card">
-    <h2>🍽️ Catering Menu / ಆಹಾರ ಪಟ್ಟಿ</h2>
-    <p class="muted">
-      Enter details only for the meals included in this event.
-    </p>
-
-    <div class="meal">
-      <h3>🌅 Breakfast / ಉಪಾಹಾರ</h3>
-
-      <label>Breakfast Date</label>
-      <input id="breakfastDate" type="date">
-
-      <label>Menu Items</label>
-      <textarea id="breakfastMenu"
-        placeholder="Idli, Vada, Sambar, Tea"></textarea>
-
-      <label>Number of Plates</label>
-      <input id="breakfastQty" type="number"
-        min="0" placeholder="0">
-
-      <label>Rate Per Plate (₹)</label>
-      <input id="breakfastRate" type="number"
-        min="0" step="0.01" placeholder="0">
-    </div>
-
-    <div class="meal">
-      <h3>☀️ Lunch / ಮಧ್ಯಾಹ್ನದ ಊಟ</h3>
-
-      <label>Lunch Date</label>
-      <input id="lunchDate" type="date">
-
-      <label>Menu Items</label>
-      <textarea id="lunchMenu"
-        placeholder="Rice, Sambar, Curry, Sweet"></textarea>
-
-      <label>Number of Plates</label>
-      <input id="lunchQty" type="number"
-        min="0" placeholder="0">
-
-      <label>Rate Per Plate (₹)</label>
-      <input id="lunchRate" type="number"
-        min="0" step="0.01" placeholder="0">
-    </div>
-
-    <div class="meal">
-      <h3>🌙 Dinner / ರಾತ್ರಿ ಊಟ</h3>
-
-      <label>Dinner Date</label>
-      <input id="dinnerDate" type="date">
-
-      <label>Menu Items</label>
-      <textarea id="dinnerMenu"
-        placeholder="Chapati, Curry, Pulao, Sweet"></textarea>
-
-      <label>Number of Plates</label>
-      <input id="dinnerQty" type="number"
-        min="0" placeholder="0">
-
-      <label>Rate Per Plate (₹)</label>
-      <input id="dinnerRate" type="number"
-        min="0" step="0.01" placeholder="0">
-    </div>
-
-    <div class="meal">
-      <h3>☕ Evening Snacks / ಸಂಜೆ ತಿಂಡಿ</h3>
-
-      <label>Snacks Date</label>
-      <input id="snacksDate" type="date">
-
-      <label>Menu Items</label>
-      <textarea id="snacksMenu"
-        placeholder="Tea, Coffee, Snacks"></textarea>
-
-      <label>Number of Plates</label>
-      <input id="snacksQty" type="number"
-        min="0" placeholder="0">
-
-      <label>Rate Per Plate (₹)</label>
-      <input id="snacksRate" type="number"
-        min="0" step="0.01" placeholder="0">
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>💰 Payment Details / ಪಾವತಿ ವಿವರ</h2>
-
-    <label>Additional Charges (₹)</label>
-    <input id="extra" type="number"
-      min="0" value="0">
-
-    <label>Final Agreed Amount (₹, optional)</label>
-    <input id="agreed" type="number"
-      min="0"
-      placeholder="Amount agreed over phone">
-
-    <p class="muted">
-      Leave blank to use the calculated total.
-      No automatic discount is applied.
-    </p>
-
-    <label>Advance Received (₹)</label>
-    <input id="advance" type="number"
-      min="0" value="0">
-
-    <div class="summary" id="liveSummary">
-      Enter meal details to calculate the bill.
-    </div>
-
-    <div class="actions">
-      <button onclick="generateBill()">
-        🧾 Generate Combined Bill
-      </button>
-
-      <button class="secondary" onclick="clearForm()">
-        Clear Form
-      </button>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>📋 Saved Bills / ಉಳಿಸಿದ ಬಿಲ್‌ಗಳು</h2>
-
-    <div id="savedBills"></div>
-  </div>
-
-  <div class="card">
-    <h2>💾 Data Backup</h2>
-
-    <button onclick="exportBackup()">
-      Download Backup
-    </button>
-
-    <p class="muted">
-      Bills are saved on this device only.
-      Export backups regularly.
-    </p>
-  </div>
-
+<div class="meal">
+<h3>🌅 Breakfast / ಉಪಾಹಾರ</h3>
+<label>Menu</label>
+<textarea id="breakfastMenu"></textarea>
+<label>Plates</label>
+<input id="breakfastQty" type="number" min="0">
+<label>Rate Per Plate</label>
+<input id="breakfastRate" type="number" min="0">
 </div>
+
+<div class="meal">
+<h3>☀️ Lunch / ಮಧ್ಯಾಹ್ನದ ಊಟ</h3>
+<label>Menu</label>
+<textarea id="lunchMenu"></textarea>
+<label>Plates</label>
+<input id="lunchQty" type="number" min="0">
+<label>Rate Per Plate</label>
+<input id="lunchRate" type="number" min="0">
+</div>
+
+<div class="meal">
+<h3>🌙 Dinner / ರಾತ್ರಿ ಊಟ</h3>
+<label>Menu</label>
+<textarea id="dinnerMenu"></textarea>
+<label>Plates</label>
+<input id="dinnerQty" type="number" min="0">
+<label>Rate Per Plate</label>
+<input id="dinnerRate" type="number" min="0">
+</div>
+</section>
+
+<section class="card">
+<h2>💰 Payment Details</h2>
+
+<label>Additional Charges</label>
+<input id="extra" type="number" min="0" value="0">
+
+<label>Final Agreed Amount (Optional)</label>
+<input id="agreed" type="number" min="0">
+
+<label>Advance Received</label>
+<input id="advance" type="number" min="0" value="0">
+
+<div class="summary" id="summary">
+Enter meal quantities and rates.
+</div>
+
+<button onclick="generateBill()">
+🧾 Generate Combined Bill
+</button>
+</section>
+
+<section class="card">
+<h2>📋 Saved Bills</h2>
+<div id="savedBills"></div>
+</section>
+
+</main>
 
 <div id="invoice"></div>
 
 <script>
-"use strict";
+const KEY="pragathiBills";
+const el=id=>document.getElementById(id);
+const txt=id=>el(id).value.trim();
+const num=id=>Number(el(id).value||0);
+const money=n=>"₹"+Number(n||0).toLocaleString("en-IN");
+const clean=s=>String(s??"").replace(/[&<>"']/g,c=>({
+"&":"&","<":"<",">":">",
+'"':""","'":"'"
+}[c]));
 
-const STORAGE_KEY = "pragathiBills";
+let bills=[];
+let current=null;
 
-let currentBill = null;
-let bills = [];
+try{
+const saved=JSON.parse(localStorage.getItem(KEY)||"[]");
+bills=Array.isArray(saved)?saved:[];
+}catch(e){bills=[];}
 
-const $ = id => document.getElementById(id);
-
-function textValue(id) {
-  return $(id).value.trim();
+function meals(){
+return ["breakfast","lunch","dinner"].map(name=>({
+name:name.charAt(0).toUpperCase()+name.slice(1),
+menu:txt(name+"Menu"),
+qty:num(name+"Qty"),
+rate:num(name+"Rate")
+}));
 }
 
-function numberValue(id) {
-  const value = $(id).value.trim();
-
-  return value === "" ? 0 : Number(value);
+function calculate(){
+const all=meals();
+const total=all.reduce((s,m)=>s+m.qty*m.rate,0)+num("extra");
+const final=txt("agreed")===""?total:num("agreed");
+const paid=num("advance");
+return {all,total,final,paid,balance:final-paid};
 }
 
-function money(amount) {
-  return "₹" + Number(amount || 0).toLocaleString(
-    "en-IN",
-    {
-      minimumFractionDigits: 2,
-      maximumFractionDigits: 2
-    }
-  );
+function updateSummary(){
+const d=calculate();
+el("summary").innerHTML=
+"Calculated: "+money(d.total)+"<br>"+
+"Final Bill: <b>"+money(d.final)+"</b><br>"+
+"Advance: "+money(d.paid)+"<br>"+
+"Balance: <b>"+money(d.balance)+"</b>";
 }
 
-function escapeHTML(value) {
-  return String(value ?? "").replace(
-    /[&<>"']/g,
-    character => ({
-      "&": "&",
-      "<": "<",
-      ">": ">",
+function generateBill(){
+const customer=txt("customer");
+const phone=txt("phone").replace(/\D/g,"");
+const eventDate=txt("eventDate");
+const billDate=txt("billDate");
+const dueDate=txt("dueDate");
+const d=calculate();
+
+if(!customer||!/^\d{10}$/.test(phone)||!eventDate||!billDate){
+alert("Enter customer, 10-digit phone, event date and bill date.");
+return;
+}
+
+if(d.all.some(m=>m.qty<0||m.rate<0||
+!Number.isFinite(m.qty)||!Number.isFinite(m.rate))){
+alert("Enter valid plate quantities and rates.");
+return;
+}
+
+const selected=d.all.filter(m=>m.qty>0);
+
+if(!selected.length||selected.some(m=>m.rate<=0)){
+alert("Enter plates and rate for at least one meal.");
+return;
+}
+
+if(![d.total,d.final,d.paid].every(Number.isFinite)||
+num("extra")<0||d.final<0||d.paid<0||d.paid>d.final){
+alert("Check final amount and advance.");
+return;
+}
+
+const bill={
+id:"PC-"+Date.now(),
+customer,phone,eventDate,billDate,dueDate,
+meals:selected,extra:num("extra"),
+total:d.final,advance:d.paid,balance:d.balance
+};
+
+try{
+const updated=[...bills,bill];
+localStorage.setItem(KEY,JSON.stringify(updated));
+bills=updated;
+}catch(e){
+alert("Unable to save invoice. Check browser storage.");
+return;
+}
+
+current=bill;
+renderInvoice(bill);
+showBills();
+el("invoice").scrollIntoView({behavior:"smooth"});
+alert("Invoice generated and saved!");
+}
+
+function renderInvoice(b){
+const rows=b.meals.map(m=>`
+<tr>
+<td><b>${clean(m.name)}</b><br>${clean(m.menu)}</td>
+<td>${m.qty}</td>
+<td>${money(m.rate)}</td>
+<td>${money(m.qty*m.rate)}</td>
+</tr>`).join("");
+
+el("invoice").style.display="block";
+el("invoice").innerHTML=`
+<h2>PRAGATHI CATERERS</h2>
+<p>Phone: 9845163099</p>
+<h3>Combined Catering Invoice</h3>
+<p>Invoice: ${clean(b.id)}<br>
+Bill Date: ${clean(b.billDate)}<br>
+Customer: ${clean(b.customer)}<br>
+Event Date: ${clean(b.eventDate)}</p>
+
+<table>
+<tr><th>Meal / Menu</th><th>Plates</th>
+<th>Rate</th><th>Amount</th></tr>
+${rows}
+</table>
+
+<h3>Total: ${money(b.total)}</h3>
+<p>Advance: ${money(b.advance)}</p>
+<h3>Balance Due: ${money(b.balance)}</h3>
+<p>Payment Due: ${clean(b.dueDate||"As agreed")}</p>
+
+<div class="no-print">
+<button onclick="window.print()">📄 Print / Save PDF</button>
+<button onclick="shareBill()">📲 WhatsApp</button>
+</div>`;
+}
+
+function shareBill(){
+if(!current)return;
+const b=current;
+const lines=b.meals.map(m=>
+m.name+": "+m.qty+" x "+money(m.rate)+
+" = "+money(m.qty*m.rate)+"\nMenu: "+m.menu
+).join("\n\n");
+
+const message=
+"PRAGATHI CATERERS\n"+
+"Invoice: "+b.id+"\n"+
+"Bill Date: "+b.billDate+"\n"+
+"Customer: "+b.customer+"\n"+
+"Event Date: "+b.eventDate+"\n\n"+
+lines+"\n\n"+
+"Total: "+money(b.total)+"\n"+
+"Paid: "+money(b.advance)+"\n"+
+"Balance: "+money(b.balance)+"\n"+
+"Due: "+(b.dueDate||"As agreed");
+
+window.open(
+"https://wa.me/91"+b.phone+
+"?text="+encodeURIComponent(message),
+"_blank");
+}
+
+function showBills(){
+el("savedBills").innerHTML=bills.length?
+bills.slice().reverse().map(b=>`
+<div class="saved">
+<b>${clean(b.customer)}</b><br>
+${clean(b.eventDate)}<br>
+Total: ${money(b.total)}<br>
+Balance: ${money(b.balance)}<br>
+<button onclick="openBill('${b.id}')">View Bill</button>
+</div>`).join(""):
+"<p>No saved invoices yet.</p>";
+}
+
+function openBill(id){
+const b=bills.find(x=>x.id===id);
+if(!b)return;
+current=b;
+renderInvoice(b);
+el("invoice").scrollIntoView({behavior:"smooth"});
+}
+
+document.querySelectorAll("input,textarea").forEach(x=>{
+x.addEventListener("input",updateSummary);
+});
+
+const now=new Date();
+el("billDate").value=
+now.getFullYear()+"-"+
+String(now.getMonth()+1).padStart(2,"0")+"-"+
+String(now.getDate()).padStart(2,"0");
+
+showBills();
+updateSummary();
+</script>
+
+</body>
+</html>
