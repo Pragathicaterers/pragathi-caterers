@@ -160,6 +160,9 @@ return {all,total,final,paid,balance:final-paid};
 
 function updateSummary(){
 const d=calculate();
+
+alert("Calculation result: " + d.total);
+
 el("summary").innerHTML=
 "Calculated: "+money(d.total)+"<br>"+
 "Final Bill: <b>"+money(d.final)+"</b><br>"+
